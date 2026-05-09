@@ -1,0 +1,10 @@
+Hello {name},
+
+This is an automated reminder regarding:
+
+👉 {reminder}
+
+Please take necessary action.
+
+Thank You,
+Automation Team
